@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahsan Qayum Shaikh | Portfolio</title>
+    <meta name="description" content="Portfolio of Ahsan Qayum Shaikh, a Student Web Developer skilled in HTML, CSS, JavaScript, Node.js, and MySQL.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">Ahsan<span>.dev</span></a>
+            <div class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+                    <span class="icon">🌙</span>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <p class="hero-subtitle">Hello, I'm</p>
+                    <h1 class="hero-title">Ahsan Qayum Shaikh</h1>
+                    <h2 class="hero-role">Student Web Developer</h2>
+                    <p class="hero-description">
+                        I build clean, responsive, and functional web applications with both frontend and backend logic.
+                        Currently a Class 9 student passionate about full-stack development.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <!-- Geometric Abstract Visual created via CSS/SVG can go here, using a placeholder div for now -->
+                    <div class="profile-placeholder"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section hidden-section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-card">
+                        <h3>Education</h3>
+                        <p class="highlight">Class 9 Student</p>
+                        <p>Pursuing academic excellence while building a professional skill set in web technologies.</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>Experience</h3>
+                        <p class="highlight">Full Stack Methods</p>
+                        <p>Experience in building web applications using HTML, CSS, JavaScript, and Backend technologies like Node.js & MySQL.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section hidden-section">
+            <div class="container">
+                <h2 class="section-title">My Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">HTML</div>
+                    <div class="skill-item">CSS</div>
+                    <div class="skill-item">JavaScript</div>
+                    <div class="skill-item">Node.js</div>
+                    <div class="skill-item">Express.js</div>
+                    <div class="skill-item">MySQL Database</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section hidden-section">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                
+                <!-- Filter Buttons -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web-apps">Web Apps</button>
+                    <button class="filter-btn" data-filter="backend">Backend</button>
+                    <button class="filter-btn" data-filter="js">JavaScript</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card" data-category="backend web-apps">
+                        <div class="project-content">
+                            <h3 class="project-title">Student Management System</h3>
+                            <p class="project-tech">Node.js • Express.js • MySQL</p>
+                            <p class="project-desc">
+                                A comprehensive system to manage student and teacher records, subjects, and authentication.
+                            </p>
+                            <ul class="project-features">
+                                <li>Login & Registration</li>
+                                <li>Record Management</li>
+                                <li>Secure Authentication</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="#" class="link-text">Authentication</a>
+                                <a href="#" class="link-text">Database</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card" data-category="js web-apps">
+                        <div class="project-content">
+                            <h3 class="project-title">Quiz Application</h3>
+                            <p class="project-tech">HTML • CSS • JavaScript</p>
+                            <p class="project-desc">
+                                Interactive quiz interface with timer-based questions and results calculation.
+                            </p>
+                            <ul class="project-features">
+                                <li>Timer Logic</li>
+                                <li>Dynamic Questions</li>
+                                <li>Score Calculation</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="#" class="link-text">Frontend Logic</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section hidden-section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:ahsanqayumshaikh@gmail.com" class="contact-link">ahsanqayumshaikh@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:+923263495773" class="contact-link">+92 326 3495773</a>
+                        </div>
+                        <div class="contact-socials">
+                            <a href="#" target="_blank" class="social-btn">GitHub</a>
+                            <a href="#" target="_blank" class="social-btn">LinkedIn</a>
+                            <a href="https://wa.me/923263495773" target="_blank" class="social-btn">WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; Ahsan Qayum Shaikh – All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
